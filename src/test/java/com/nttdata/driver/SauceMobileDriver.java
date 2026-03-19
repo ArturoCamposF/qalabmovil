@@ -5,8 +5,9 @@ import io.appium.java_client.android.options.UiAutomator2Options;
 import io.appium.java_client.ios.IOSDriver;
 import io.appium.java_client.ios.options.XCUITestOptions;
 import net.thucydides.core.webdriver.DriverSource;
-import net.thucydides.model.environment.SystemEnvironmentVariables;
-import net.thucydides.model.util.EnvironmentVariables;
+import net.thucydides.core.environment.SystemEnvironmentVariables;
+import net.thucydides.core.util.EnvironmentVariables;
+import net.thucydides.core.webdriver.DriverSource;
 import org.openqa.selenium.WebDriver;
 
 import java.net.MalformedURLException;
